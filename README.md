@@ -1,16 +1,23 @@
-## Hi there 👋
-
-<!--
-**mahmoud99mzm-crypto/mahmoud99mzm-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+محمود أحمد عبد العزيز
+طالب سنة أولى في كلية الحاسبات والمعلومات، قسم الذكاء الاصطناعي — جامعة سوهاج الأهلية.
+بابني منتجات ويب عربية كاملة وبنزّلها على النت: قاعدة بيانات، تسجيل دخول، منطق على السيرفر، وواجهة.
+المشاريع
+🎓 نزاكر — مذاكرة وامتحانات على أسئلة صفك
+منصة تعليمية للطلاب المصريين: امتحانات مؤقتة بتتصحح على السيرفر، شرح لكل سؤال، مراجعة الأخطاء، فيديوهات ومذكرات مقسّمة على الصفوف، ألعاب تعليمية، ومساعد ذكي اسمه «دحيح» بيجاوب على أسئلة المنهج بالكتابة أو بصورة السؤال.
+HTML · CSS · JavaScript · Supabase · Vercel
+🔗 nwzaker-exams.vercel.app (https://nwzaker-exams.vercel.app/quize/)
+💎 روجيل — متجر مجوهرات
+متجر عربي كامل: كتالوج منتجات، سلة، دفع، وسجل طلبات. قاعدة البيانات محمية بحيث بيانات طلبات العملاء مش متاحة لأي زائر مجهول، وقراءتها للمسؤول فقط، مع حساب لكل عميل وسجل طلباته.
+HTML · CSS · JavaScript · Supabase · Vercel
+🔗 rogelluxury.vercel.app (https://rogelluxury.vercel.app/)
+🤖 فهمها — مساعد مذاكرة بالذكاء الاصطناعي
+مساعد عربي بيجاوب على أسئلة الطلاب في المنهج، بردود متدفقة، ومحادثات محفوظة، وتذكيرات مذاكرة، وتجربة تطبيق موبايل بتتثبت من المتصفح مباشرة.
+HTML · CSS · JavaScript · LLM APIs · PWA
+🔗 fhmha1-ai.vercel.app (https://fhmha1-ai.vercel.app/)
+المهارات
+Python C++ JavaScript HTML CSS
+تصميم متوافق مع الموبايل · تخطيط عربي RTL · Supabase · Vercel · PWA
+التواصل
+نزاكر: https://nwzaker-exams.vercel.app/quize/
+روجيل: https://rogelluxury.vercel.app/
+فهمها: https://fhmha1-ai.vercel.app/
